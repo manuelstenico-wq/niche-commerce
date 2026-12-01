@@ -1,3 +1,6 @@
+const searchbar = document.querySelector("#search-bar textarea");
+const noResultAlert = document.querySelector("#no-results")
+
 fetch("data.json")
     .then(Response=>{
         if(!Response.ok){
@@ -15,3 +18,17 @@ fetch("data.json")
             list_obj.textContent+=bevanda.immagine;
         })
     })
+
+document.addEventListener('change', () => {
+    const searchQuery = searchbar.textContent.replaceAll(new RegExp(" +"), " ").trim().toLowerCase();
+    document.querySelectorAll("#coffee-selection").forEach(element => {
+        if (element.firstChild.childNodes[1].textContent.includes(searchQuery) || element.firstChild.childNodes[2].textContent.includes(searchQuery)) {
+            element.classList.remove("hidden");
+            noResultAlert.classList.add("hidden");
+            noResultAlert.innerHTML = `"Nessun testo contenente "${searchQuery}" è stato trovato`;
+        } else {
+            element.classList.add("hidden");
+            noResultAlert.classList.add("hidden");
+        }
+    });
+})

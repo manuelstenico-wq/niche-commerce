@@ -7,11 +7,27 @@
     --primary-font-family: 'JetBrains Mono';
 }
 
-img {
+#search-bar label {
+    font-size: 2vh;
+}
+
+.coffee-thumbnail {
+    aspect-ratio: 1/1;
+    width: 5%;
     height: auto;
+}
+
+.coffee-name, .coffee-description {
+    font-family: var(--primary-font-family);
+    color: var(--primary-color);
+}
+
+.coffee-name {
+    font-size: 5vh;
 }
 
 #page-title {
     font-family: var(--primary-font-family);
     font-size: 1vh;
 }
+

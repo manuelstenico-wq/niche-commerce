@@ -5,6 +5,7 @@
     <meta lang="It">
     <link rel="stylesheet" href="./style.css">
     <!-- <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <title>NichE-Coffee</title>
   </head>
   <body>
@@ -13,10 +14,20 @@
       <h2 name="page-title">Nich(E-Coffee)</h2>
     </header>
     <main>
+      <div id="search-bar">
+        <label for="search-input">
+          <p>Cerca</p>
+          <i class="fa fa-search"></i>
+        </label>
+        <textarea name="search-input"></textarea>
+      </div>
+      <div id="no-results">
+        <h3></h3>
+      </div>
       <ul id="coffee-selection">
         <li>
             <div class="coffee-card">
-              <img class="coffee-name" src="./../resources/caffeMacchiato.jpg" alt="COFFEE_THUMBNAIL">
+              <img class="coffee-thumbnail" src="./../resources/caffeMacchiato.jpg" alt="COFFEE_THUMBNAIL">
               <h3 class="coffee-name">COFFEE_NAME</h3>
               <p class="coffee-description">COFFEE_DESCRIPTION</p>
             </div>
