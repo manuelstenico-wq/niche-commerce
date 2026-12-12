@@ -15,13 +15,37 @@ fetch("../resources/data.json")
             if(bevanda.caffeinato==true){
                 list_obj.textContent+="(la bevanda contiene caffeina)";
             }
-            list_obj.className="coffe-description"
+            list_obj.className="coffe-card"
             list_obj.onclick=openWindow
             var image=document.createElement("img")
+            var button=document.createElement("button")
             image.src="./../resources/"+bevanda.immagine;
-            image.className="coffe-image"
+            image.className="coffee-thumbnail"
             list_obj.appendChild(image)
+            button.textContent="Aggiungi al carrello"
+            button.className="addToCart"
+            button.onclick=()=>{
+                let lista=JSON.parse(localStorage.getItem('bevande')) || [];
+                let bevandaAggiunta={
+                    bevanda: bevanda.nome,
+                    prezzo: bevanda.prezzo,
+                    caffeinato: bevanda.caffeinato,
+                    immagine: bevanda.immagine,
+                    quantita: 1
+                }
+                for (let i = 0; i < lista.length; i++) {
+                    if(lista[i].bevanda === bevandaAggiunta.bevanda) {
+                        lista[i].quantita += 1;
+                        localStorage.setItem('bevande', JSON.stringify(lista));
+                        return;
+                    }
+                }
+                lista.push(bevandaAggiunta);
+                localStorage.setItem('bevande', JSON.stringify(lista));
+            }
+            list_obj.appendChild(button)
             list.appendChild(list_obj);
+
         })
     })
 
@@ -40,5 +64,5 @@ document.addEventListener('change', () => {
 })
 
 function openWindow(){
-    
+
 }
