@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="200mm"
+   height="200mm"
+   viewBox="0 0 200 200"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="nicheE-CoffeeLogo.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="true"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.63"
+     inkscape:cx="587.42331"
+     inkscape:cy="438.95706"
+     inkscape:window-width="3840"
+     inkscape:window-height="2066"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0.50813872"
+         id="stop1" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0.82802546"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient2"
+       x1="41.726688"
+       y1="128.89227"
+       x2="168.14035"
+       y2="78.536331"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.5482969,0,0,1.5482969,-30.977734,-72.009558)" />
+    <filter
+       inkscape:label="Bloom"
+       inkscape:menu="Bevels"
+       inkscape:menu-tooltip="Soft, cushion-like bevel with matte highlights"
+       style="color-interpolation-filters:sRGB;"
+       id="filter15"
+       x="-0.10475648"
+       y="-0.46371743"
+       width="1.209513"
+       height="1.9274349">
+      <feGaussianBlur
+         result="result1"
+         in="SourceAlpha"
+         stdDeviation="2.2"
+         id="feGaussianBlur13" />
+      <feSpecularLighting
+         result="result0"
+         specularExponent="18.1"
+         specularConstant="2"
+         surfaceScale="5"
+         id="feSpecularLighting13">
+        <feDistantLight
+           azimuth="225"
+           elevation="24"
+           id="feDistantLight13" />
+      </feSpecularLighting>
+      <feComposite
+         result="result6"
+         operator="in"
+         in2="SourceAlpha"
+         id="feComposite13" />
+      <feMorphology
+         radius="5.7"
+         operator="dilate"
+         id="feMorphology13" />
+      <feGaussianBlur
+         result="result11"
+         stdDeviation="5.7"
+         id="feGaussianBlur14" />
+      <feDiffuseLighting
+         surfaceScale="5"
+         result="result3"
+         diffuseConstant="2"
+         in="result1"
+         id="feDiffuseLighting14">
+        <feDistantLight
+           elevation="25"
+           azimuth="225"
+           id="feDistantLight14" />
+      </feDiffuseLighting>
+      <feBlend
+         result="result7"
+         mode="multiply"
+         in="result3"
+         in2="SourceGraphic"
+         id="feBlend14" />
+      <feComposite
+         in="result7"
+         operator="in"
+         in2="SourceAlpha"
+         result="result91"
+         id="feComposite14" />
+      <feBlend
+         result="result9"
+         mode="lighten"
+         in="result6"
+         in2="result91"
+         id="feBlend15" />
+      <feComposite
+         in="result11"
+         in2="result9"
+         id="feComposite15" />
+    </filter>
+    <filter
+       inkscape:label="3D Marble"
+       inkscape:menu="Materials"
+       inkscape:menu-tooltip="3D warped marble texture"
+       height="3.1405657"
+       y="-1.0702828"
+       width="1.2894668"
+       x="-0.14473341"
+       style="color-interpolation-filters:sRGB;"
+       id="filter36">
+      <feGaussianBlur
+         stdDeviation="4"
+         result="result8"
+         id="feGaussianBlur32" />
+      <feTurbulence
+         seed="50"
+         result="result7"
+         type="turbulence"
+         numOctaves="7"
+         baseFrequency="0.01 0.01"
+         id="feTurbulence32" />
+      <feColorMatrix
+         result="result5"
+         values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1.4 0 "
+         id="feColorMatrix32" />
+      <feComposite
+         result="result6"
+         in="result5"
+         operator="in"
+         in2="result8"
+         id="feComposite32" />
+      <feDisplacementMap
+         in="result5"
+         xChannelSelector="A"
+         yChannelSelector="A"
+         scale="100"
+         result="result4"
+         in2="result6"
+         id="feDisplacementMap32" />
+      <feFlood
+         flood-opacity="1"
+         flood-color="rgb(224,224,224)"
+         id="feFlood32" />
+      <feComposite
+         result="result2"
+         operator="atop"
+         in2="result4"
+         id="feComposite33" />
+      <feComposite
+         in="result2"
+         operator="atop"
+         in2="SourceGraphic"
+         result="result9"
+         id="feComposite34" />
+      <feBlend
+         result="fbSourceGraphic"
+         mode="darken"
+         in2="result9"
+         id="feBlend34" />
+      <feGaussianBlur
+         stdDeviation="5"
+         in="fbSourceGraphic"
+         result="result0"
+         id="feGaussianBlur34" />
+      <feSpecularLighting
+         in="result0"
+         result="result1"
+         lighting-color="rgb(255,255,255)"
+         surfaceScale="8"
+         specularConstant="0.8"
+         specularExponent="30"
+         id="feSpecularLighting34">
+        <feDistantLight
+           elevation="55"
+           azimuth="235"
+           id="feDistantLight34" />
+      </feSpecularLighting>
+      <feComposite
+         in2="fbSourceGraphic"
+         in="result1"
+         result="result2"
+         operator="in"
+         id="feComposite35" />
+      <feComposite
+         in="fbSourceGraphic"
+         result="result4"
+         operator="arithmetic"
+         k2="1"
+         k3="1"
+         in2="result2"
+         id="feComposite36" />
+    </filter>
+  </defs>
+  <g
+     inkscape:label="Livello 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="path1"
+       style="fill:url(#linearGradient2);fill-opacity:1;stroke-width:23.2245;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:20"
+       d="m 28.121995,90.836538 a 85.953362,85.953362 0 0 0 -0.203227,5.914371 85.953362,85.953362 0 0 0 85.952832,85.953641 85.953362,85.953362 0 0 0 85.95364,-85.953641 85.953362,85.953362 0 0 0 -0.20403,-5.914371 z" />
+    <path
+       id="rect4"
+       style="fill:#000000;fill-opacity:1;stroke-width:23.2245;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:20"
+       d="m 29.332161,90.67999 c -15.82624,0 -28.56693528,12.74149 -28.56693528,28.56774 v 25.16889 c 0,15.82622 12.74069528,28.56773 28.56693528,28.56773 h 7.42497 4.907841 0.01362 62.280938 V 156.62381 H 67.518754 c 1.741384,-3.69782 2.713954,-7.83478 2.713954,-12.20719 v -25.16889 c 0,-15.82625 -12.741495,-28.56774 -28.567736,-28.56774 z m 3.649276,12.58485 h 19.128901 c 9.760679,0 17.618305,7.85762 17.618305,17.61831 v 21.64602 c 0,9.76067 -7.857626,17.6183 -17.618305,17.6183 H 32.981437 c -9.760677,0 -17.618303,-7.85763 -17.618303,-17.6183 v -21.64602 c 0,-9.76069 7.857626,-17.61831 17.618303,-17.61831 z" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.03px;font-family:'Cities Typeface';-inkscape-font-specification:'Cities Typeface';letter-spacing:0.729948px;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke-width:8.27655;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:20;filter:url(#filter36)"
+       x="36.031006"
+       y="124.89029"
+       id="text6"><tspan
+         id="tspan6"
+         style="stroke-width:8.27655"
+         x="36.031006"
+         y="124.89029"
+         sodipodi:role="line">E-COFFEE</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:68.7189px;font-family:'Cities Typeface';-inkscape-font-specification:'Cities Typeface';letter-spacing:1.78956px;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke-width:20.291;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:20"
+       x="39.743481"
+       y="65.325478"
+       id="text7"
+       transform="scale(0.73924345,1.3527343)"><tspan
+         sodipodi:role="line"
+         id="tspan7"
+         style="stroke-width:20.291"
+         x="39.743481"
+         y="65.325478">NICHE</tspan></text>
+  </g>
+</svg>
