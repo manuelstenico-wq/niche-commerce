@@ -1,13 +1,14 @@
 const bevande_nel_carrello = JSON.parse(localStorage.getItem('bevande'));
 const carrello=document.getElementById("cart-items");
 if(bevande_nel_carrello){
+    costo_totale=0;
     bevande_nel_carrello.forEach(bevanda=>{
         let list_obj=document.createElement("li");
         list_obj.textContent=bevanda.bevanda+" prezzo: "+bevanda.prezzo+"$"+" quantità: "+bevanda.quantita;
-        /*let image=document.createElement("img")
+        let image=document.createElement("img")
         image.src="./../resources/"+bevanda.immagine;
         image.className="coffee-thumbnail"
-        list_obj.appendChild(image)*/
+        carrello.appendChild(image)
         let aggiungi=document.createElement("button")
         aggiungi.textContent="+"
         aggiungi.onclick=()=>{
@@ -26,8 +27,11 @@ if(bevande_nel_carrello){
             }
             location.reload();
         }
+        costo_totale+=bevanda.prezzo*bevanda.quantita;
         list_obj.appendChild(sottrai)
         list_obj.appendChild(aggiungi)
         carrello.appendChild(list_obj);
     })
+    document.getElementById("totale").textContent="Totale: "+costo_totale.toFixed(2)+"$"
 }
+

@@ -21,7 +21,7 @@ fetch("../resources/data.json")
             var button=document.createElement("button")
             image.src="./../resources/"+bevanda.immagine;
             image.className="coffee-thumbnail"
-            list_obj.appendChild(image)
+            list.appendChild(image)
             button.textContent="Aggiungi al carrello"
             button.className="addToCart"
             button.onclick=()=>{
