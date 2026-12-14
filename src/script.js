@@ -16,6 +16,7 @@ fetch("../resources/data.json")
         products.bevande.forEach(bevanda=>{
             const list_obj=document.createElement("li");
             const image=document.createElement("img")
+            const button=document.createElement("button")
             image.src="./../resources/"+bevanda.immagine;
             image.className="coffee-thumbnail"
             list_obj.appendChild(image)
