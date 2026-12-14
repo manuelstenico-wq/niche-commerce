@@ -1,7 +1,9 @@
 const searchbar = document.querySelector("#search-bar textarea");
 const noResultAlert = document.querySelector("#no-results");
 const coffeeSelection = document.querySelector("#coffee-selection");
-const currencySymbol = "€";
+if (localStorage.getItem("currencySymbol") !== "€") {
+    localStorage.setItem("currencySymbol", "€")
+}
 
 fetch("../resources/data.json")
     .then(Response=>{
@@ -12,9 +14,8 @@ fetch("../resources/data.json")
     }).then(products=>{
         const list=coffeeSelection;
         products.bevande.forEach(bevanda=>{
-            var list_obj=document.createElement("li");
-            var image=document.createElement("img")
-            var button=document.createElement("button")
+            const list_obj=document.createElement("li");
+            const image=document.createElement("img")
             image.src="./../resources/"+bevanda.immagine;
             image.className="coffee-thumbnail"
             list_obj.appendChild(image)
@@ -26,8 +27,8 @@ fetch("../resources/data.json")
                 <div class="price-container">    
                     <span>prezzo:</span>
                     <div class="price">
-                        <span class="currency-symbol">${currencySymbol}</span>
-                        <p class="price-value">${bevanda.prezzo.toFixed(2)}</p>
+                        <span class="currency-symbol">${localStorage.getItem("currencySymbol")}</span>
+                        <p class="value">${bevanda.prezzo.toFixed(2)}</p>
                     </div>
                 </div>
             `;
@@ -40,14 +41,14 @@ fetch("../resources/data.json")
             button.onclick=()=>{
                 let lista=JSON.parse(localStorage.getItem('bevande')) || [];
                 let bevandaAggiunta={
-                    bevanda: bevanda.nome,
+                    nome: bevanda.nome,
                     prezzo: bevanda.prezzo,
                     caffeinato: bevanda.caffeinato,
                     immagine: bevanda.immagine,
                     quantita: 1
                 }
                 for (let i = 0; i < lista.length; i++) {
-                    if(lista[i].bevanda === bevandaAggiunta.bevanda) {
+                    if(lista[i].bevanda === bevandaAggiunta.nome) {
                         lista[i].quantita += 1;
                         localStorage.setItem('bevande', JSON.stringify(lista));
                         return;

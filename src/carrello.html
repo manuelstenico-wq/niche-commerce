@@ -5,19 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./carrello.css">
 </head>
 <body>
-    <h1>Il mio carrello</h1>
-    <ul id="cart-items">
-        
-    </ul>
-
-    <p id="totale" ></p>
-    <a href="index.html">Torna alla pagina principale</a>
-    <p></p>
-    <a href="checkout.html"> vai al checkout </a>
-
+    <header>
+        <img src="./../resources/nicheE-CoffeeLogo.svg" alt="NichE-Coffee Logo" id="header-logo">
+        <h1>Il mio carrello</h1>
+        <p id="totale" ></p>
+        <div id="links">
+            <div>
+                <span>-></span>
+                <a href="index.html">Ritorna alla pagina principale</a> 
+            </div>
+            <div>
+                <span>-></span>
+                <a href="checkout.html">vai al checkout</a> 
+            </div>  
+        </div>
+    </header>
+    <main>
+        <div id="no-items" class="hidden">
+            <h3>Non hai ancora niente nel carrello...</h3>
+        </div>
+        <ul id="cart-items"> 
+        </ul>
+    </main>
+    <footer>
+      <p>Created by Manuel Stenico, Mattia Bertoli and Nicola Crepaldi</p>
+    </footer>
     <script src="script-carrello.js"></script>
-
 </body>
 </html>

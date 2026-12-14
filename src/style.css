@@ -5,6 +5,8 @@
     --primary-color: #ffc895;
     --borders: solid black 0.5vw;
     --primary-font-family: 'JetBrains Mono', bold;
+    --price-tag-font-family: '7Segment Classic', bold;
+    --fancy-font-family: 'Cities Typeface';
 }
 
 html {
@@ -23,7 +25,7 @@ header {
 header, footer {
     position: fixed;
     background-color: var(--primary-color);
-    font-family: 'Cities Typespace';
+    font-family: var(--fancy-font-family);
     margin-left: 0.75%;
     width: 100%;
     display: flex;
@@ -50,7 +52,7 @@ main:has(#coffee-selection.hidden) + footer {
     border-top: none;
 }
 
-main:not(:has(#coffee-selection.hidden)) {
+main:not(:has(#coffee-selection.hidden)), main:not(:has(#cart-items.hidden)) {
     min-height: 80vh;
     box-sizing: border-box;
 }
@@ -115,7 +117,7 @@ main:not(:has(#coffee-selection.hidden)) {
     font-family: 'ChunkFive', bold;
 }
 
-#cart-link {
+#cart-link, a {
     display: flex;
     flex-direction: row;
     margin-right: 3vw;
@@ -141,6 +143,10 @@ main:not(:has(#coffee-selection.hidden)) {
     display: none !important;
 }
 
+.invisible {
+    visibility: hidden;
+}
+
 #no-results {
     font-family: var(--primary-font-family);
     font-size: 2.5vh;
@@ -150,12 +156,11 @@ main:not(:has(#coffee-selection.hidden)) {
     padding: 1vh 0 1vh 2vh;
 }
 
-#coffee-selection {
+#coffee-selection, #cart-items {
     list-style-type: none;
     display: flex;
     flex-direction: column;
     gap: 2vh;
-    width: 100%;
     font-family: var(--primary-font-family);
     margin-left: -5%;
 }
@@ -165,17 +170,18 @@ main:not(:has(#coffee-selection.hidden)) {
     flex-direction: row;
     align-items: center;
     gap: 1vw;
-    width: 100%;
+    width: 94%;
     padding-bottom: 2vh;
     padding-left: 1vw;
+    padding-right: 2vw;
     border-bottom: var(--borders);
 }
 
-#coffee-selection .coffee-card:not(.hidden):first-of-type {
+#coffee-selection .coffee-card:not(.hidden):first-of-type, #cart-items .coffee-card:first-of-type {
     padding-top: 0;
 }
 
-#coffee-selection:not(:has(.hidden)) .coffee-card:last-child {
+#coffee-selection:not(:has(.hidden)) {
     border-bottom: none;
 }
 
@@ -209,14 +215,14 @@ main:not(:has(#coffee-selection.hidden)) {
 }
 
 .coffee-info .name {
-    font-family: 'Cities Typespace', bold;
+    font-family: var(--fancy-font-family), bold;
     font-size: 5vh;
     background-color: var(--primary-color);
     padding: 0.5vh 1vw;
     border-radius: 1vw;
 }
 
-.price-container {
+.price-container, #totale, .quantity-container {
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -225,11 +231,11 @@ main:not(:has(#coffee-selection.hidden)) {
     gap: 0.8vw;
 }
 
-.price-container h3, .price-container p {
+.price-container h3, .price-container p, #totale p, .quantity-container p {
     margin: 0;
 }
 
-.price-container .price {
+.price-container .price, #totale .price, .quantity-container {
     background-color: #00bbff7d;
     padding: 0.5vh 1vw;
     border-radius: 1vw;
@@ -239,13 +245,13 @@ main:not(:has(#coffee-selection.hidden)) {
     gap: 0.5vw;
 }
 
-.price-container .currency-symbol {
-    font-family: 'Cities Typespace', bold;
+.price-container .currency-symbol, #totale .currency-symbol {
+    font-family: var(--fancy-font-family), bold;
     font-size: 3.5vh;
 }
 
-.price-container .price-value {
-    font-family: '7Segment Modern', bold;
+.value {
+    font-family: var(--price-tag-font-family);
     font-size: 3.5vh;
 }
 
@@ -259,7 +265,7 @@ main:not(:has(#coffee-selection.hidden)) {
     
     box-shadow: 0 0.35vw 0 black;
     
-    font-family: 'Cities Typespace', bold;
+    font-family: var(--fancy-font-family), bold;
     font-size: 3.5vh;
     color: black;
     cursor: pointer;
