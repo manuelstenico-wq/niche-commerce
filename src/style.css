@@ -7,9 +7,13 @@
     --primary-font-family: 'JetBrains Mono';
     --price-tag-font-family: '7Segment Classic';
     --fancy-font-family: 'Cities Typeface';
+
+    --left-offset: 2vw;
 }
 
-html {
+html, body {
+    margin: 0;
+    padding: 0;
     background-color: var(--primary-color);
     overflow-x: hidden;
 }
@@ -17,31 +21,41 @@ html {
 header {
     height: 15vh;
     top: 0;
-    left: 0;
     border-bottom: var(--borders);
     gap: 10vh;
 }
 
+footer {
+    bottom: 0;
+    height: 5vh;
+    border-top: var(--borders);
+}
+
 header, footer {
     position: fixed;
+    left: var(--left-offset);
+    width: calc(100% - var(--left-offset));
     background-color: var(--primary-color);
     font-family: var(--fancy-font-family);
-    margin-left: 0.75%;
-    width: 100%;
+    margin-left: 0;
     display: flex;
     flex-direction: row;
     justify-content: center;
     align-items: center;
+    box-sizing: border-box;
+    z-index: 10;
 }
 
 main {
     margin-top: 15vh;
     margin-bottom: 5vh;
-    margin-right: -1%;
-    width: 105%;
+    margin-left: var(--left-offset);
+    margin-right: 0;
+    width: calc(100% - var(--left-offset));
     border-left: var(--borders);
     background-color: white;
-    padding: 0.5vh 1vw;
+    padding: 0.5vh 0;
+    box-sizing: border-box;
 }
 
 main:has(#coffee-selection.hidden) {
@@ -52,7 +66,7 @@ main:has(#coffee-selection.hidden) + footer {
     border-top: none;
 }
 
-main:not(:has(#coffee-selection.hidden)), main:not(:has(#cart-items.hidden)) {
+main:not(:has(#coffee-selection.hidden)), main:has(#cart-items.hidden) {
     min-height: 80vh;
     box-sizing: border-box;
 }
@@ -152,8 +166,10 @@ main:not(:has(#coffee-selection.hidden)), main:not(:has(#cart-items.hidden)) {
     font-size: 2.5vh;
     color: red;
     border-bottom: var(--borders);
-    margin-left: -1%;
-    padding: 1vh 0 1vh 2vh;
+    margin-left: 0;
+    padding: 1vh 2vw;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 #coffee-selection, #cart-items {
@@ -162,23 +178,27 @@ main:not(:has(#coffee-selection.hidden)), main:not(:has(#cart-items.hidden)) {
     flex-direction: column;
     gap: 2vh;
     font-family: var(--primary-font-family);
-    margin-left: -5%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
 }
+
 
 .coffee-card {
     display: flex;
     flex-direction: row;
     align-items: center;
     gap: 1vw;
-    width: 94%;
+    width: 100%;
     padding-bottom: 2vh;
     padding-left: 1vw;
     padding-right: 2vw;
     border-bottom: var(--borders);
+    box-sizing: border-box;
 }
 
 #coffee-selection .coffee-card:not(.hidden):first-of-type, #cart-items .coffee-card:first-of-type {
-    padding-top: 0;
+    padding-top: 1vh;
 }
 
 #coffee-selection:not(:has(.hidden)) {
@@ -289,7 +309,6 @@ main:not(:has(#coffee-selection.hidden)), main:not(:has(#cart-items.hidden)) {
 
 footer {
     bottom: 0;
-    left: 0;
     height: 5vh;
     border-top: var(--borders);
 }
