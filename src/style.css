@@ -1,33 +1,289 @@
 @import url("./fonts.css");
 
 /* CSS variables definition: */
-.root {
-    --primary-color: #333;
-    --borders: solid var(--primary-color) 0.5vw;
-    --primary-font-family: 'JetBrains Mono';
+:root {
+    --primary-color: #ffc895;
+    --borders: solid black 0.5vw;
+    --primary-font-family: 'JetBrains Mono', bold;
+}
+
+html {
+    background-color: var(--primary-color);
+    overflow-x: hidden;
+}
+
+header {
+    height: 15vh;
+    top: 0;
+    left: 0;
+    border-bottom: var(--borders);
+    gap: 10vh;
+}
+
+header, footer {
+    position: fixed;
+    background-color: var(--primary-color);
+    font-family: 'Cities Typespace';
+    margin-left: 0.75%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    margin-top: 15vh;
+    margin-bottom: 5vh;
+    margin-right: -1%;
+    width: 105%;
+    border-left: var(--borders);
+    background-color: white;
+    padding: 0.5vh 1vw;
+}
+
+main:has(#coffee-selection.hidden) {
+    padding-bottom: 0;
+}
+
+main:has(#coffee-selection.hidden) + footer {
+    border-top: none;
+}
+
+main:not(:has(#coffee-selection.hidden)) {
+    min-height: 80vh;
+    box-sizing: border-box;
+}
+
+#header-logo {
+    padding-left: 1vw;
+    width: auto;
+    height: 15vh;
+}
+
+#search-bar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1vw;
+}
+
+#search-bar:hover #search-input {
+    width: 45vw;
 }
 
 #search-bar label {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5vw;
+    height: 4vh;
+    font-size: 4vh;
+    cursor: pointer;
+}
+
+#search-bar label i {
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+    transition: transform 0.3s ease-in-out, scale 0.3s ease-in-out;
+}
+
+#search-bar label i:hover {
+    transform: translate(-1.5rem, 0.25rem) rotate(45deg) scale(1.75);
+}
+
+#search-bar label p {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    line-height: 1;
+}
+
+#search-input {
+    width: 20vw;
+    height: 4vh;
+    padding: 0 1vw;
     font-size: 2vh;
+    line-height: 4vh;
+    box-sizing: border-box;
+    resize: none;
+    white-space: nowrap;
+    overflow: hidden;
+    transition: width 0.5s ease-in-out;
+    font-family: 'ChunkFive', bold;
+}
+
+#cart-link {
+    display: flex;
+    flex-direction: row;
+    margin-right: 3vw;
+    margin-left: auto;
+    align-items: center;
+    gap: 2vw;
+    text-decoration: none;
+    color: black;
+    font-family: var(--primary-font-family);
+    font-weight: 800;
+}
+
+#cart-link i {
+    display: inline-block;
+    transition: transform 0.3s ease-in-out;
+}
+
+#cart-link:hover i {
+    transform: translateX(1rem);
+}
+
+.hidden {
+    display: none !important;
+}
+
+#no-results {
+    font-family: var(--primary-font-family);
+    font-size: 2.5vh;
+    color: red;
+    border-bottom: var(--borders);
+    margin-left: -1%;
+    padding: 1vh 0 1vh 2vh;
+}
+
+#coffee-selection {
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    width: 100%;
+    font-family: var(--primary-font-family);
+    margin-left: -5%;
+}
+
+.coffee-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1vw;
+    width: 100%;
+    padding-bottom: 2vh;
+    padding-left: 1vw;
+    border-bottom: var(--borders);
+}
+
+#coffee-selection .coffee-card:not(.hidden):first-of-type {
+    padding-top: 0;
+}
+
+#coffee-selection:not(:has(.hidden)) .coffee-card:last-child {
+    border-bottom: none;
+}
+
+.coffee-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.coffee-info h3 {
+    margin: 0;
+}
+
+.coffee-info p {
+    margin: 0;
 }
 
 .coffee-thumbnail {
     aspect-ratio: 1/1;
-    width: 5%;
+    width: 10vw;
     height: auto;
+    object-fit: cover;
+    border-radius: 1vw;
+    margin-left: 1vw;
 }
 
-.coffee-name, .coffee-description {
+.coffee-name {
     font-family: var(--primary-font-family);
     color: var(--primary-color);
 }
 
-.coffee-name {
+.coffee-info .name {
+    font-family: 'Cities Typespace', bold;
     font-size: 5vh;
+    background-color: var(--primary-color);
+    padding: 0.5vh 1vw;
+    border-radius: 1vw;
 }
 
-#page-title {
-    font-family: var(--primary-font-family);
-    font-size: 1vh;
+.price-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0.5vh;
+    gap: 0.8vw;
 }
 
+.price-container h3, .price-container p {
+    margin: 0;
+}
+
+.price-container .price {
+    background-color: #00bbff7d;
+    padding: 0.5vh 1vw;
+    border-radius: 1vw;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5vw;
+}
+
+.price-container .currency-symbol {
+    font-family: 'Cities Typespace', bold;
+    font-size: 3.5vh;
+}
+
+.price-container .price-value {
+    font-family: '7Segment Modern', bold;
+    font-size: 3.5vh;
+}
+
+.coffee-card button {
+    width: 50%;
+    height: 5vh;
+    padding: 0.5vh 1vw;
+    border: solid black 0.2vw;
+    border-radius: 0.5vw;
+    background-color: var(--primary-color);
+    
+    box-shadow: 0 0.35vw 0 black;
+    
+    font-family: 'Cities Typespace', bold;
+    font-size: 3.5vh;
+    color: black;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    transition: transform 0.15s ease-out, box-shadow 0.15s ease-out, background-color 0.2s ease;
+}
+
+.coffee-card button:hover {
+    background-color: #ffd8b4;
+    transform: translateY(-0.1vw);
+    box-shadow: 0 0.45vw 0 black;
+}
+
+.coffee-card button:active {
+    transform: translateY(0.35vw);
+    box-shadow: 0 0 0 black;
+}
+
+footer {
+    bottom: 0;
+    left: 0;
+    height: 5vh;
+    border-top: var(--borders);
+}

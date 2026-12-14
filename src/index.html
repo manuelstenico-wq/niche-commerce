@@ -4,24 +4,24 @@
     <meta charset=UTF-8>
     <meta lang="It">
     <link rel="stylesheet" href="./style.css">
-    <!-- <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"> -->
+    <link rel="shortcut icon" href="./../resources/favicon.png" type="image/png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <title>NichE-Coffee</title>
   </head>
   <body>
     <header>
-      <label for="page-title">Welcome to</label>
-      <h2 name="page-title">Nich(E-Coffee)</h2>
-    </header>
-    <main>
+      <img src="./../resources/nicheE-CoffeeLogo.svg" alt="NichE-Coffee Logo" id="header-logo">
       <div id="search-bar">
-        <label for="search-input">
+        <label for="search-input" onclick="searchCoffees()">
           <p>Cerca</p>
           <i class="fa fa-search"></i>
         </label>
-        <textarea name="search-input"></textarea>
+        <textarea id="search-input"></textarea>
       </div>
-      <div id="no-results">
+      <a id="cart-link" href="carrello.html"><i class="fa fa-shopping-cart"></i>Vai al carrello</a>
+    </header>
+    <main>
+      <div id="no-results" class="hidden">
         <h3></h3>
       </div>
       <ul id="coffee-selection">
