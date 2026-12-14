@@ -4,8 +4,8 @@
 :root {
     --primary-color: #ffc895;
     --borders: solid black 0.5vw;
-    --primary-font-family: 'JetBrains Mono', bold;
-    --price-tag-font-family: '7Segment Classic', bold;
+    --primary-font-family: 'JetBrains Mono';
+    --price-tag-font-family: '7Segment Classic';
     --fancy-font-family: 'Cities Typeface';
 }
 
