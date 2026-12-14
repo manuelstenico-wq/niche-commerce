@@ -28,7 +28,7 @@ fetch("../resources/data.json")
                     <span>prezzo:</span>
                     <div class="price">
                         <span class="currency-symbol">${localStorage.getItem("currencySymbol")}</span>
-                        <p class="price-value">${bevanda.prezzo.toFixed(2)}</p>
+                        <p class="value">${bevanda.prezzo.toFixed(2)}</p>
                     </div>
                 </div>
             `;
