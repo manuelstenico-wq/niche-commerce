@@ -1,0 +1,38 @@
+@import url(./fonts.css);
+
+#totale {
+    margin: 0;
+}
+
+#links {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+#links div {
+    display: flex;
+    gap: 2vw;
+}
+
+#links div span {
+    display: inline-block;
+    font-family: var(--primary-font-family);
+    transition: transform 0.25s ease-in-out;
+}
+
+#links div:hover span  {
+    transform: translateX(1rem);
+}
+
+.coffee-card {
+    margin-right: 19%;
+}
+
+.coffee-card button {
+    width: 10%;
+}
+
+#no-items {
+    font-family: var(--fancy-font-family);
+}
