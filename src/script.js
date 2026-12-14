@@ -34,7 +34,6 @@ fetch("../resources/data.json")
             bevanda.caffeinato==true ? div.innerHTML+="<p class='info'>Avvertenza: la bevanda contiene caffeina.</p>" : div.innerHTML+="<br>";
             list_obj.className="coffee-card"
             list_obj.onclick=openWindow
-            const button=document.createElement("button")
             button.innerHTML=`Aggiungi al carrello <i class="fa fa-shopping-cart"></i>`
             button.className="addToCart"
             button.onclick=()=>{
