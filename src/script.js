@@ -14,6 +14,7 @@ fetch("../resources/data.json")
         products.bevande.forEach(bevanda=>{
             var list_obj=document.createElement("li");
             var image=document.createElement("img")
+            var button=document.createElement("button")
             image.src="./../resources/"+bevanda.immagine;
             image.className="coffee-thumbnail"
             list_obj.appendChild(image)
@@ -58,6 +59,7 @@ fetch("../resources/data.json")
             div.appendChild(button)
             list_obj.appendChild(div);
             list.appendChild(list_obj);
+
         })
     })
 
@@ -84,7 +86,7 @@ function searchCoffees () {
 };
 
 function openWindow(){
-    
+
 }
 
 searchbar.addEventListener("keydown", (event) => {

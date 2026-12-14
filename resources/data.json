@@ -1,10 +1,64 @@
 {
     "bevande":[
-        {
-            "nome":"caffeMacchiato",
-            "prezzo": 2 ,
-            "caffeinato":true,
-            "immagine": "caffeMacchiato.jpg"
-        }
-    ]
+    {
+        "nome": "Espresso",
+        "prezzo": 1.2,
+        "caffeinato": true,
+        "immagine": "caffeEspresso.jpeg"
+    },
+    {
+        "nome": "Cappuccino",
+        "prezzo": 1.8,
+        "caffeinato": true,
+        "immagine": "cappucino.jpeg"
+    },
+    {
+        "nome": "Latte Macchiato",
+        "prezzo": 2.2,
+        "caffeinato": true,
+        "immagine": "latteMacchiato.jpeg"
+    },
+    {
+        "nome": "Caffè Americano",
+        "prezzo": 1.7,
+        "caffeinato": true,
+        "immagine": "caffeAmericano.jpeg"
+    },
+    {
+        "nome": "Mocha",
+        "prezzo": 2.5,
+        "caffeinato": true,
+        "immagine": "Mocha.jpeg"
+    },
+    {
+        "nome": "Caffè Decaffeinato",
+        "prezzo": 1.3,
+        "caffeinato": false,
+        "immagine": "caffeDecaffeinato.jpeg"
+    },
+    {
+        "nome": "Caffè d'Orzo",
+        "prezzo": 1.4,
+        "caffeinato": false,
+        "immagine": "caffeD'orzo.jpeg"
+    },
+    {
+        "nome": "Flat White",
+        "prezzo": 2.3,
+        "caffeinato": true,
+        "immagine": "flatWhite.jpeg"
+    },
+    {
+        "nome": "Caffè al Ginseng",
+        "prezzo": 1.6,
+        "caffeinato": false,
+        "immagine": "caffeAlGinseg.jpeg"
+    },
+    {
+        "nome": "Cold Brew",
+        "prezzo": 2.6,
+        "caffeinato": true,
+        "immagine": "ColdBrew.jpeg"
+    }
+]
 }

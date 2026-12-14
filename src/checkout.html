@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="checkout.css">
+  <script src="checkout.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="carrello.html">torna alla pagina principale</a>
+  </header>
+
+  <main class="checkout-layout">
+    <section class="checkout-form-section">
+      <h1>Checkout</h1>
+
+
+      <form id="checkout-form" novalidate>
+        <fieldset>
+
+          <label for="email">Indirizzo email</label>
+          <input type="email" id="email" name="email" placeholder="nome@esempio.it" autocomplete="email" required>
+          <small class="error" id="email-error"></small>
+        </fieldset>
+
+        <fieldset>
+
+          <label for="address">Indirizzo</label>
+          <input type="text" id="address" name="address" placeholder="Via e numero civico" autocomplete="street-address"
+            required>
+          <small class="error" id="address-error"></small>
+
+          <div class="two-columns">
+            <div>
+              <label for="cap">CAP</label>
+              <input type="text" id="cap" name="cap" placeholder="38100" inputmode="numeric" maxlength="5"
+                autocomplete="postal-code" required>
+              <small class="error" id="cap-error"></small>
+            </div>
+            <div>
+              <label for="city">Città</label>
+              <input type="text" id="city" name="city" placeholder="Trento" autocomplete="address-level2" required>
+              <small class="error" id="city-error"></small>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Metodo di pagamento</legend>
+          <label class="payment-option">
+            <input type="radio" name="payment" value="Carta di credito/debito" required>
+            <span>Carta di credito/debito</span>
+          </label>
+          <label class="payment-option">
+            <input type="radio" name="payment" value="PayPal">
+            <span>PayPal</span>
+          </label>
+          <label class="payment-option">
+            <input type="radio" name="payment" value="Contrassegno">
+            <span>Contrassegno</span>
+          </label>
+          
+        </fieldset>
+
+        <button class="submit-button" type="submit">Conferma ordine</button>
+
+      </form>
+
+      <section id="confirmation" class="confirmation" hidden aria-live="polite">
+        <div class="success-icon">✓</div>
+        <h2>Ordine confermato!</h2>
+        <p>L'ordine è stato completata correttamente.</p>
+        <p id="order-number" class="order-number"></p>
+        <a href="index.html" class="back-link">Torna al catalogo</a>
+      </section>
+    </section>
+
+    <aside class="order-summary">
+      <h2>Riepilogo ordine</h2>
+      <div id="order-items" class="order-items"></div>
+      <div class="summary-line"><span>Subtotale</span><strong id="subtotal">€ 0,00</strong></div>
+      <div class="summary-line"><span>Spedizione</span><strong id="shipping">€ 4,90</strong></div>
+      <div class="summary-line total"><span>Totale</span><strong id="total">€ 0,00</strong></div>
+
+    </aside>
+  </main>
+</body>
+
+</html>
